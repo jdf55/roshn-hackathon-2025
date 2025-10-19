@@ -1,0 +1,18 @@
+### صحة السيرفر
+GET http://127.0.0.1:8000/health
+
+### مثال بحث 1
+POST http://127.0.0.1:8000/search
+Content-Type: application/json
+
+{
+  "text": "أبغى شقة بالرياض ب 500 ألف 3 غرف تمليك"
+}
+
+### مثال بحث 2
+POST http://127.0.0.1:8000/search
+Content-Type: application/json
+
+{
+  "text": "ميزانيتي من 300 ألف إلى 600 ألف في جدة شقة"
+}

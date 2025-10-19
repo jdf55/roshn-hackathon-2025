@@ -1,0 +1,7 @@
+[
+  {"id":"m1","title":"شقة جديدة بحي اليرموك","price":480000,"city":"الرياض","bedrooms":3,"type":"apartment","source":"MockDB","url":"https://example.com/1"},
+  {"id":"m2","title":"شقة فاخرة قرب النرجس","price":520000,"city":"الرياض","bedrooms":4,"type":"apartment","source":"MockDB","url":"https://example.com/2"},
+  {"id":"m3","title":"فيلا دبلكس","price":1500000,"city":"الرياض","bedrooms":5,"type":"villa","source":"MockDB","url":"https://example.com/3"},
+  {"id":"m4","title":"شقة تمليك بجدة","price":600000,"city":"جدة","bedrooms":3,"type":"apartment","source":"MockDB","url":"https://example.com/4"},
+  {"id":"m5","title":"شقة اقتصادية بالرياض","price":350000,"city":"الرياض","bedrooms":2,"type":"apartment","source":"MockDB","url":"https://example.com/5"}
+]
